@@ -1,0 +1,17 @@
+{
+  "name": "calmargin",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/preview.mjs",
+    "test:auth": "node scripts/test-auth.mjs",
+    "test:e2e": "playwright test",
+    "test:e2e:report": "playwright show-report",
+    "test": "npm run test:auth && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "miniflare": "^4.20251001.0"
+  }
+}

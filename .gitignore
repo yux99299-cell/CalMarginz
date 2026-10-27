@@ -1,0 +1,12 @@
+node_modules/
+*.tar.gz
+.preview/
+.wrangler/
+
+.env
+.env.local
+.env.*.local
+
+.e2e/
+test-results/
+playwright-report/
